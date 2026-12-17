@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005117-C5A7-LeaderRussellWaltersRamseyIffSubtransitive",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "557977536c7ffbb8e0911d920e1afa5a7298e376be614433badc00c0ea096b09",
+      "source": {
+        "revision": "604bace9c4506f2746c3c2e44ec1f4152c3fb7be",
+        "path": "README.md",
+        "sha256": "3da76ea1614c9c15edcf7b6d455ab0e4c87924b17f1650b820554c110ef9f08d",
+        "authors": [
+          "Imre Leader",
+          "Paul A. Russell",
+          "Mark Walters"
+        ],
+        "locator": "Section 1, page 3, Conjecture A and the following definition of subtransitivity. Ramsey definition on page 2.",
+        "prior_credit": "Leader, Russell, and Walters formulated the equivalence as Conjecture A. Their Theorem 4.2 distinguishes being spherical from being subtransitive."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $n\\in\\mathbb{N}$ and let $A\\subseteq\\mathbb{R}^n$ be finite, with each Euclidean space equipped with its Euclidean distance. Call $A$ Ramsey if for every positive integer $k$ there is a positive integer $d=d(A,k)$ such that every coloring $\\chi\\colon\\mathbb{R}^d\\to\\{0,\\ldots,k-1\\}$ has a monochromatic copy of $A$. This means there is a map $f\\colon A\\to\\mathbb{R}^d$ preserving all pairwise distances and a color $i$ such that $\\chi(f(x))=i$ for every $x\\in A$. The distance-preserving image is congruent to $A$.\n\nA finite set $T\\subseteq\\mathbb{R}^m$ is transitive if its group of ambient Euclidean isometries carrying $T$ onto itself acts transitively on $T$. Explicitly, for any $x,y\\in T$ there is an onto isometry $g\\colon\\mathbb{R}^m\\to\\mathbb{R}^m$ with $g(T)=T$ and $g(x)=y$. Call $A$ subtransitive if it has a congruent copy contained in such a finite transitive set $T$ in some $\\mathbb{R}^m$ with $m\\geq 1$. The dimension $m$ may exceed $n$.\n\nLeader, Russell, and Walters conjecture that a finite set is Ramsey if and only if it is subtransitive.",
+          "title": "Leader–Russell–Walters conjecture on Ramsey sets and subtransitivity",
+          "value": "Fixes both directions of Conjecture A using distance-preserving copies and the action of the ambient isometry group on a finite set."
+        },
+        "zh": {
+          "statement": "设 $n\\in\\mathbb{N}$，$A\\subseteq\\mathbb{R}^n$ 是有限点集，各欧氏空间均取欧氏距离。若对每个正整数 $k$ 都存在正整数 $d=d(A,k)$，使任意染色 $\\chi\\colon\\mathbb{R}^d\\to\\{0,\\ldots,k-1\\}$ 都含有 $A$ 的单色全等副本，就称 $A$ 为拉姆齐集。也就是说，存在保持所有点对距离的映射 $f\\colon A\\to\\mathbb{R}^d$ 和一种颜色 $i$，使每个 $x\\in A$ 都满足 $\\chi(f(x))=i$。映射的像与 $A$ 全等。\n\n设 $T\\subseteq\\mathbb{R}^m$ 是有限点集。若把 $T$ 映到其自身的全体环境空间等距变换在 $T$ 上传递作用，就称 $T$ 为传递点集。具体而言，对任意 $x,y\\in T$，存在满射等距映射 $g\\colon\\mathbb{R}^m\\to\\mathbb{R}^m$，使 $g(T)=T$ 且 $g(x)=y$。若 $A$ 的某个全等副本包含于某个 $\\mathbb{R}^m$ 中的有限传递点集 $T$，其中 $m\\geq 1$，就称 $A$ 为次传递点集。维数 $m$ 可以大于 $n$。\n\nLeader、Russell 和 Walters 猜想有限点集是拉姆齐集当且仅当它是次传递点集。",
+          "title": "Leader–Russell–Walters 关于拉姆齐集与次传递性的猜想",
+          "value": "用保持距离的副本与有限点集上的环境空间等距变换群作用，固定猜想 A 的两个方向。"
+        }
+      }
+    }
+  }
 }
